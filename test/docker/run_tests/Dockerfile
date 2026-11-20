@@ -1,4 +1,4 @@
-FROM alpine:3.19
+FROM alpine:3.24
 
 ARG UID=1000
 ARG GID=1000
